@@ -240,7 +240,7 @@ const App = () => {
               21 - 23 JANUARY 2027
             </p>
             <p className="text-sm sm:text-md md:text-xl font-bold mb-6">
-              Bangalore , India
+              Citadel Sarovar Portico, Bangalore , India
             </p>
 
             <div className="bg-white/10 backdrop-blur-md rounded-xl shadow-2xl p-3 sm:p-4 w-full max-w-md border border-white/30 mx-auto md:mx-0">
